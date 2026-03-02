@@ -1,0 +1,5 @@
+numpy
+pandas
+neo4j
+graphdatascience
+dotenv
