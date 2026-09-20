@@ -1,0 +1,7 @@
+patient_id,disease_id,diagnosed_date,status
+BC01,DOG01,2024-05-10,Active
+BC02,DOG02,2023-08-20,Active
+BC03,D003,2025-03-12,Active
+BC04,D004,2022-11-10,Active
+BC05,D005,2021-07-22,Active
+BC05,D002,2022-01-15,Active

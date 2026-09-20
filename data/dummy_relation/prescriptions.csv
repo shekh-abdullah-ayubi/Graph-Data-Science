@@ -1,0 +1,7 @@
+patient_id,drug_id,prescribed_date,dosage,status
+BC01,DR001,2026-01-10,500mg,Active
+BC01,DR002,2026-02-15,10mg,Active
+BC02,DR001,2026-01-20,850mg,Active
+BC03,DR003,2026-03-10,90mcg,Active
+BC04,DR004,2026-02-05,15mg,Active
+BC05,DR005,2026-01-25,20mg,Active

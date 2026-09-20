@@ -1,0 +1,5 @@
+disease_id,name,icd_code,category
+D002,Hypertension,I10,Cardiovascular
+D003,Asthma,J45,Respiratory
+D004,Rheumatoid Arthritis,M06,Autoimmune
+D005,Heart Failure,I50,Cardiovascular

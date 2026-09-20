@@ -1,0 +1,6 @@
+patient_id,plan_id,start_date,status
+BC01,INS001,2025-01-01,Active
+BC02,INS002,2024-01-01,Active
+BC03,INS001,2025-06-01,Active
+BC04,INS002,2023-01-01,Active
+BC05,INS003,2021-01-01,Active

@@ -1,0 +1,6 @@
+drug_id,name,brand_name,drug_class
+DR001,Metformin,GlucoSafe,Antidiabetic
+DR002,Lisinopril,PressuCare,ACE Inhibitor
+DR003,Albuterol,Respira,Bronchodilator
+DR004,Methotrexate,RheumaCare,Immunosuppressant
+DR005,Atorvastatin,LipiControl,Statin

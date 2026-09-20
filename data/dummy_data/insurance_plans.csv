@@ -1,0 +1,4 @@
+plan_id,payer_name,plan_name,plan_type
+INS001,ABC Health,ABC Gold,Commercial
+INS002,XYZ Health,XYZ Silver,Commercial
+INS003,Government Health,Senior Care,Government
